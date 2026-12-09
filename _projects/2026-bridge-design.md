@@ -26,14 +26,14 @@ The initial design chosen for the trusses is deliberately quite simple, consisti
 
 The calculations below show how I arrived at the necessary cross-sectional area.
 
-<object data="{{ '/assets/file.pdf' | relative_url }}" type="application/pdf" width="100%" height="800px">
+<object data="{{ '/assets/page.pdf' | relative_url }}" type="application/pdf" width="100%" height="800px">
 </object>
 
 Based on these calculations, solid structural steel members with a cross sectional area of 56 square millimeters will be used for all members of the truss. This will give the truss the necessary rigidity while also being slightly larger than the minimum member size needed for member <i>df </i> to have a factor of safety of two, which should allow the overall structure to have a factor of safety over two once weight is accounted for.
 
 <b> Calculation of Weight and Verification of Factor of Safety </b>
 
-<object data="{{ '/assets/file.pdf' | relative_url }}" type="application/pdf" width="100%" height="800px">
+<object data="{{ '/assets/also.pdf' | relative_url }}" type="application/pdf" width="100%" height="800px">
 </object>
 
 This calculation clearly shows that my truss design is capable of supporting its own weight along with the 15 kN applied load (half of the total, as two trusses comprise the footbridge). There are a few design weaknesses, however, chief among them that buckling of members in compression was not considered in this design, which is why it requires so little steel. In actuality, the members in compression would fail far before reaching yield due to buckling, and to account for this more material would be needed. Additionally, the large gaps created by the open truss design would require some manner of safety fencing or netting along the sides of the bridge to mitigate the fall risk.
